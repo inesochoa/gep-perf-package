@@ -4,7 +4,7 @@ Version: 0.1.0
 Summary: Package extracted from make_gep_perf.ipynb for matching and performance studies.
 Requires-Python: >=3.9
 Description-Content-Type: text/markdown
-Requires-Dist: numpy<2.0
+Requires-Dist: numpy
 Requires-Dist: pyyaml
 Requires-Dist: tqdm
 Requires-Dist: matplotlib
@@ -15,7 +15,7 @@ Requires-Dist: vector
 
 # gep-perf
 
-This package is a direct extraction of the functionality in `make_gep_perf.ipynb` into an importable Python package with a CLI.
+This package is designed to allow for simple, configurable, studies of different triggers. 
 
 ## Install (editable)
 
@@ -45,6 +45,7 @@ signal_files: [".../outputGEPNtuple.root"]
 background_files: [".../outputGEPNtuple.root", "..."]
 background_weights: [76.66, 3.66, 0, 0, 0, 0]
 reco_prefixes: ["AntiKt4GEPCellsE6LSB40G4TowerAlgJets", "..."]
+reco_labels: ["GEP E6 LSB40", "..."]  # optional display labels for plots
 truth_prefix: AntiKt4TruthJets
 truth_suffix: ""
 match_dict:
@@ -75,7 +76,9 @@ truth_pt_min: 20.0
 pt_min: 5.0
 reco_iso_dr: 0.4
 truth_iso_dr: 0.6
-extra_vars: []
+extra_vars:
+  AntiKt4GEPCellsE6LSB40G4TowerAlgJets: ["em_frac", "timing"]
+  L1_jFexSRJetRoI: ["quality"]
 ```
 
 ### Supported selector names

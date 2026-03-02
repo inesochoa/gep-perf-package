@@ -1,0 +1,98 @@
+name: Jet
+signal_files:
+- /lstore/titan/miochoa/TriggerAD/samples/zprime2EJ_mu140.root
+background_files:
+- /lstore/titan/miochoa/TriggerAD/samples/JZ0_mu140.root
+- /lstore/titan/miochoa/TriggerAD/samples/JZ1_mu140.root
+background_weights:
+- 76.66268004
+- 3.656677112
+#- 0.0
+#- 0.0
+#- 0.0
+#- 0.0
+reco_prefixes:
+- WTAConeGEPCellsTowerJets
+- L1_gFexLRJetRoI
+truth_prefix: AntiKt10TruthJets
+truth_suffix: ''
+match_dict:
+  pt_reco_names:
+  - pt
+  - et
+reco_pt_min: 10.0
+truth_pt_min: 10.0
+pt_min: 10.0
+#reco_iso_dr: 0.8
+#truth_iso_dr: 0.8
+nobjs:
+- 1
+#- 2
+#- 3
+#- 4
+selectors:
+- name: null_selector
+  label: ''
+truth_pt_bins:
+- 10.0
+- 20.0
+- 30.0
+- 40.0
+- 50.0
+- 100.0
+- 150.0
+- 200.0
+- 250.0
+- 300.0
+- 350.0
+- 400.0
+- 450.0
+- 500.0
+- 550.0
+- 600.0
+- 650.0
+- 700.0
+- 750.0
+- 800.0
+- 850.0
+- 900.0
+- 950.0
+- 1000.0
+- 1050.0
+- 1100.0
+- 1150.0
+- 1200.0
+- 1250.0
+truth_eta_bins:
+- -4.9
+- -3.2
+- -2.5
+- -1.5
+- -1.375
+- -1.0
+- 0.0
+- 1.0
+- 1.375
+- 1.5
+- 2.5
+- 3.2
+- 4.9
+do_rho_sub: true
+rates:
+- 50.0
+#- 60.0
+#- 75.0
+#- 100.0
+triggers:
+- - 60.0
+  - 100.0
+  - 160.0
+#- - 50.0
+#  - 60.0
+#- - 50.0
+#  - 90.0
+#- - 40.0
+#  - 50.0
+extra_vars: []
+tree: ntuple
+dr_max: 0.8
